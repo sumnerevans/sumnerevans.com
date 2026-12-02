@@ -16,7 +16,6 @@ swap:
   "chat ?bots?": chatbot(s)
   adaptor: adapter
   administrate: administer
-  afterwards: afterward
   alphabetic: alphabetical
   alphanumerical: alphanumeric
   an URL: a URL
