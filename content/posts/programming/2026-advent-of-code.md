@@ -1,0 +1,30 @@
+---
+title: Advent of Code 2026
+date: 2026-11-30T09:00:00-06:00
+tags:
+  - Programming
+  - Advent of Code
+  - Competition
+---
+
+I'm
+[streaming Advent of Code](https://www.youtube.com/playlist?list=PLL1oLCtBgAGc)
+this year on YouTube.
+
+Here are my results so far.
+
+```
+Day   -Part 1-   -Part 2-
+  3   00:15:42   00:30:16
+  2   00:05:56   00:12:23
+  1   00:04:06   00:04:48
+```
+
+Here are some notes that may be updated throughout the competition.
+
+- **Day 1: Advent of Reading Comprehension.** I failed to read the actual prompt
+  which was asking for most frequent, not just max 🤦
+- **Day 2: Advent of Modulus.** I ended up just simulating the robot instead of
+  trying to do math to get a (more) closed form solution.
+- **Day 3: Advent of Delta Math.** I found it very difficult to compute the
+  corners of the squares, especially in part 2 where they were rotated.
