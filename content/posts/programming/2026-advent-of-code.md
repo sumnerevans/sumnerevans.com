@@ -15,10 +15,13 @@ Here are my results so far.
 
 ```
 Day   -Part 1-   -Part 2-
+  4   00:53:59   00:55:28
   3   00:15:42   00:30:16
   2   00:05:56   00:12:23
   1   00:04:06   00:04:48
 ```
+
+<!--more-->
 
 Here are some notes that may be updated throughout the competition.
 
@@ -28,3 +31,10 @@ Here are some notes that may be updated throughout the competition.
   trying to do math to get a (more) closed form solution.
 - **Day 3: Advent of Delta Math.** I found it very difficult to compute the
   corners of the squares, especially in part 2 where they were rotated.
+- **Day 4: Advent of Overthinking.** I think I really overthought the solution
+  on this problem. Once I just decided to simulate, things went better, but even
+  that was very difficult to implement. My friend [Renn](https://renntg.com/)
+  and the streamer
+  [Jonathan Paulson](https://www.youtube.com/watch?v=Ruyyu6ZE1zg) arrived at
+  similar, much more elegant solutions which were a lot less prone to
+  implementation errors. My delta time was good, though.
