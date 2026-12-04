@@ -13,6 +13,8 @@ you are looking for a solid travel laptop.
 In no particular order, here are a few things that really stood out for the
 travel use-case:
 
+<!--more-->
+
 - **Battery life.** I did not have to charge it during the conference except for
   one day where I'd forgotten to charge it overnight. And on that day, I only
   had to charge it for a few minutes to get through the last few hours of the
