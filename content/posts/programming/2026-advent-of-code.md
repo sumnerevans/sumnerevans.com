@@ -15,6 +15,7 @@ Here are my results so far.
 
 ```
 Day   -Part 1-   -Part 2-
+  5   00:27:50   00:46:05
   4   00:53:59   00:55:28
   3   00:15:42   00:30:16
   2   00:05:56   00:12:23
@@ -38,3 +39,5 @@ Here are some notes that may be updated throughout the competition.
   [Jonathan Paulson](https://www.youtube.com/watch?v=Ruyyu6ZE1zg) arrived at
   similar, much more elegant solutions which were a lot less prone to
   implementation errors. My delta time was good, though.
+- **Day 5: Advent of Eval.** I constructed a string and used `eval` to perform
+  the operations. I then proceeded to not know how to do a BFS.
