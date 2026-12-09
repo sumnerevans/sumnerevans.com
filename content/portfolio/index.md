@@ -2,9 +2,7 @@
 title: Portfolio
 date: 2021-08-01 09:04:00
 description: |
-  I'm a software engineer and educator. I have six years of industry experience
-  as a software engineer, and I have taught classes at a university level
-  including one graduate level course.
+  I'm a software engineer and educator. I have seven years of industry experience as a software engineer, and I have taught classes at a university level including one graduate level course.
 build:
   publishResources: true
 ---
@@ -14,6 +12,29 @@ build:
 > This is my CV. You may want to view my [resume](./resume.pdf) instead.
 
 ## Experience
+
+<details id="experience-canam-fde" class="portfolio-item" open>
+  <summary>
+    <div class="company-logo">
+      <img src="./images/canam-logo.svg" alt="Can/Am Technologies Logo">
+    </div>
+    <h3>
+      Senior Forward Deployed Engineer</a>
+      <a class="permalink" href="#experience-canam-fde"
+        aria-label="Permalink to Senior Forward Deployed Engineer at Can/Am Technologies">{{< ico "tabler" "outline/link" >}}</a>
+    </h3>
+    <span>December 2026 - Present</span>
+    <p>
+      <a href="https://canamtechnologies.com" target="_blank">Can/Am Technologies</a>
+    </p>
+  </summary>
+  <div>
+    I transitioned to an IC role as a forward-deployed engineer responsible building integrations with
+    third-party vendors. I work on every part of the project including building prototypes, gathering
+    technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
+    integration.
+  </div>
+</details>
 
 <details id="experience-canam-tech-lead" class="portfolio-item" open>
   <summary>
@@ -25,7 +46,7 @@ build:
       <a class="permalink" href="#experience-canam-tech-lead"
         aria-label="Permalink to Senior Implementation Tech Lead at Can/Am Technologies">{{< ico "tabler" "outline/link" >}}</a>
     </h3>
-    <span>April 2025 - Present</span>
+    <span>April 2025 - December 2026</span>
     <p>
       <a href="https://canamtechnologies.com" target="_blank">Can/Am Technologies</a>
     </p>
