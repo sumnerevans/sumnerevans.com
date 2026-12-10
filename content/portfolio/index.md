@@ -30,7 +30,7 @@ build:
   </summary>
   <div>
     <p>
-      I transitioned to an IC role as a forward-deployed engineer responsible building integrations with
+      I transitioned to an IC role as a forward deployed engineer responsible building integrations with
       third-party vendors. I work on every part of the project including building prototypes, gathering
       technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
       integration.
