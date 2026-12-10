@@ -1,6 +1,6 @@
 # Sumner Evans
 
-> Sumner Evans is a tech lead at [Can/Am Technologies](https://canamtechnologies.com) in Denver, Colorado. This is his personal website, portfolio, and blog.
+> Sumner Evans is a forward deployed engineer at [Can/Am Technologies](https://canamtechnologies.com) in Denver, Colorado. This is his personal website, portfolio, and blog.
 
 For current biographical information, start with the About page. The Portfolio is a detailed CV covering professional experience, education, projects, and presentations. The posts below are a small selection of the writing on this site; the full archive is available at https://sumnerevans.com/posts/.
 
