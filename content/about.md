@@ -6,7 +6,7 @@ aliases:
 ---
 
 My name is Sumner, and I live in Denver, Colorado. I am a
-[forward-deployed engineer]({{<ref"/portfolio#experience-canam-fde">}}) at
+[forward deployed engineer]({{<ref"/portfolio#experience-canam-fde">}}) at
 [Can/Am Technologies](https://canamtechnologies.com/), a 5th Degree Black Belt
 and certified instructor in ATA Taekwondo under Chief Master Corina Black, and
 a Colorado School of Mines alum.
