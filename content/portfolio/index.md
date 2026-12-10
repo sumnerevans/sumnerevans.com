@@ -19,7 +19,7 @@ build:
       <img src="./images/canam-logo.svg" alt="Can/Am Technologies Logo">
     </div>
     <h3>
-      Senior Forward Deployed Engineer</a>
+      Senior Forward Deployed Engineer
       <a class="permalink" href="#experience-canam-fde"
         aria-label="Permalink to Senior Forward Deployed Engineer at Can/Am Technologies">{{< ico "tabler" "outline/link" >}}</a>
     </h3>
@@ -29,10 +29,12 @@ build:
     </p>
   </summary>
   <div>
-    I transitioned to an IC role as a forward-deployed engineer responsible building integrations with
-    third-party vendors. I work on every part of the project including building prototypes, gathering
-    technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
-    integration.
+    <p>
+      I transitioned to an IC role as a forward-deployed engineer responsible building integrations with
+      third-party vendors. I work on every part of the project including building prototypes, gathering
+      technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
+      integration.
+    <p>
   </div>
 </details>
 
@@ -42,7 +44,7 @@ build:
       <img src="./images/canam-logo.svg" alt="Can/Am Technologies Logo">
     </div>
     <h3>
-      Senior Implementation Tech Lead</a>
+      Senior Implementation Tech Lead
       <a class="permalink" href="#experience-canam-tech-lead"
         aria-label="Permalink to Senior Implementation Tech Lead at Can/Am Technologies">{{< ico "tabler" "outline/link" >}}</a>
     </h3>
