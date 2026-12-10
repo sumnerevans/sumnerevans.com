@@ -34,7 +34,7 @@ build:
       third-party vendors. I work on every part of the project including building prototypes, gathering
       technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
       integration.
-    <p>
+    </p>
   </div>
 </details>
 
