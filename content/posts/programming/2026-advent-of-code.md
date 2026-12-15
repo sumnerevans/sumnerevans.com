@@ -1,6 +1,6 @@
 ---
 title: Advent of Code 2026
-date: 2026-11-30T09:00:00-06:00
+date: 2026-12-01T09:00:00-06:00
 tags:
   - Programming
   - Advent of Code
@@ -15,6 +15,10 @@ Here are my results so far.
 
 ```
 Day   -Part 1-   -Part 2-
+  9   00:52:00          -
+  8   00:12:28          -
+  7   00:25:35          -
+  6   01:04:02          -
   5   00:27:50   00:46:05
   4   00:53:59   00:55:28
   3   00:15:42   00:30:16
