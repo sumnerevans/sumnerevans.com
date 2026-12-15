@@ -6,6 +6,7 @@ tags:
   - Conferences
   - KubeCon
   - Salt Lake City
+image: images/postman.jpg
 ---
 
 This week, I attended KubeCon in Salt Lake City, Utah. I attend with my friend
@@ -106,18 +107,26 @@ of the most memorable ones.
   works. They spent very little time on mechanisms for preventing and detecting
   etcd exhaustion, and how to deal with it.
 
-- **GPU Observability with eBPF: From Kernel Hooks to Kubernetes Metrics**
-
-
-
-- **OTel Blueprints: Prescriptive Patterns for Enterprise Observability**
 - **From Citadel to Contract: Migrating a Monolith with 500+ Services to
   Kubernetes**
-  - Breaking Change Budget
+
+  On Thursday, we attended a talk by a Cisco engineer about her experience
+  migrating a monolith to a microservice architecture. The most important
+  concept that the speaker talked about was a _Breaking Change Budget_: a budget
+  of how much the platform/architecture team can make breaking changes for their
+  users (the other teams at the company). This budget can be earned by solving
+  problems for the other teams such as reducing deployment toil, enabling
+  previously impossible/difficult use-cases, etc. Then, when you make the
+  breaking change, you will have to spend that budget. The teams will be more
+  willing to accept breaking changes when they understand that the change is
+  required to solve their specific problems.
 
 - **Fast and Furious: OTel Drift**
 
-  fun
+  For the last talk of the day on Thursday, we went to a talk where a woman had
+  added OpenTelemetry metrics to her RC car. It was a fun talk, and honestly I
+  was mainly paying attention to the little car her helper driving around the
+  room for the talk.
 
 ## Parties and Events
 
@@ -130,14 +139,37 @@ of the most memorable ones.
   (nobody knew any of the songs), the food was meh, and the alcohol was mid. We
   left after like half an hour wandering around and found a bar to hang out at.
 
-- **Sip and Ship with Octopus Deploy** (wed)
+- **Sip and Ship with Octopus Deploy**
 
-  - hard to get to (downstairs)
+  On Wednesday, there was an event at a cocktail bar hosted by Octopus Deploy.
+  Getting to it was difficult because it was downstairs, and since Tyler had
+  injured his foot and was on a knee scooter, we had to carry it downstairs and
+  he had to hop all the way down the stairs. The hors d'oeuvres and drinks were
+  really good, though.
 
-- **Postman** (wed)
-- **Escape Room** (wed)
+- **Postman**
 
-  Contributed absolutely nothing, but drank too much alcohol TODO
+  We then headed over to another event at a rooftop bar hosted by Postman. The
+  food and drinks weren't as good as the other party, but we got a picture with
+  the Postman mascot!
+
+  ![Picture of Tyler and me with the Postman mascot](./images/postman.jpg)
+
+- **Escape Room**
+
+  After the Postman event, we went over to an escape room experience where there
+  were multiple rooms and you had to use Kubernetes knowledge to get from one
+  room to the next. Each room had progressively better snacks and alcohol.
+
+  Tyler and I found a couple other guys to be on our team of four, but within
+  about five minutes of entering, we lost track of them and never saw them
+  again, so it was just us.
+
+  Unfortunately, the cluster provisioning service was totally busted for the
+  majority of the event. By the time they got it up, I was way too inebriated to
+  be helpful (not that I would have been helpful anyway because of my lack of
+  actual Kubernetes knowledge). Tyler ended up just soloing the entire "escape"
+  and somehow, he won second place!
 
 ## Showcase Hall
 
