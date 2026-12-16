@@ -4,6 +4,7 @@ title: Sumner Evans
 theme: smol
 summaryLength: 60
 timeout: 360s
+enableRobotsTXT: true
 
 taxonomies:
   tag: tags
