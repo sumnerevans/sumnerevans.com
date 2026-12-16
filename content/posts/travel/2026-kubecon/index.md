@@ -12,9 +12,9 @@ image: images/postman.jpg
 This week, I attended KubeCon in Salt Lake City, Utah. I attend with my friend
 [Tyler](https://tbwright.dev/). I don't use Kubernetes at work, nor do I use it
 for personal projects, but it's a core technology of the industry. It also gave
-me an excuse to go on a trip, and take some much needed time off from work. We
-went a few days early and stayed a few extra days at the end, which you can read
-about in my post about [Salt Lake City]({{<ref"./slc.md">}}).
+me an excuse to go on a trip, and take some much needed time off from work.
+
+![](./images/sponsors.jpg)
 
 The main conference went from Tuesday through Thursday, but on Monday there were
 lots of co-located events and workshops. I'm going to describe the various talks
@@ -142,10 +142,10 @@ of the most memorable ones.
 - **Sip and Ship with Octopus Deploy**
 
   On Wednesday, there was an event at a cocktail bar hosted by Octopus Deploy.
-  Getting to it was difficult because it was downstairs, and since Tyler had
-  injured his foot and was on a knee scooter, we had to carry it downstairs and
-  he had to hop all the way down the stairs. The hors d'oeuvres and drinks were
-  really good, though.
+  Getting to it was difficult because it was downstairs. Tyler had injured his
+  foot a few days before the conference and was on a knee scooter, so I had to
+  carry it downstairs and he had to hop all the way down the stairs. The hors
+  d'oeuvres and drinks were really good, though.
 
 - **Postman**
 
@@ -176,8 +176,37 @@ of the most memorable ones.
 Throughout the entire conference, the vendor showcase hall was open. The space
 was huge!
 
-- food
+There were probably twenty enormous displays from companies like Amazon and
+Microsoft, and then another hundred smaller ones for second-tier companies.
+
+On Tuesday, we ended up spending most of the afternoon walking around talking to
+vendors and taking their swag.
+
+![This was just a small fraction of the enormous company booths](./images/showcase.jpg)
+
+The showcase hall was also where the lunch was served every day. Considering it
+was Sodexo food, it was pretty good. There were also lots of snacks and soft
+drinks around the showcase hall, so we never went hungry or thirsty.
 
 ## Takeaways
 
-- otel
+I quite enjoyed the conference. Some of the talks were quite good and I learned
+about lots of interesting technology that I had little experience with or not
+even known about such as OpenTelemetry. The showcase hall was quite extravagant
+and the side-events were fun as well. The conference food was good, the venue
+was nice.
+
+Of course the biggest theme was AI. I think every single talk and vendor booth
+we went to mentioned it in some way. AI is transformational, but I think that
+it's going to take a long time to propagate the efficiencies through the tech
+industry, and even longer to propagate through the rest of the economy. Even the
+most technical people are still trying to learn how to use it effectively, as
+demonstrated by the variety of ways people were leveraging it.
+
+I think that the things I learned about at the conference were valuable because
+the architecture team at my company is currently in the process of rewriting our
+entire product into a distributed monolith running on Kubernetes. I'm definitely
+dubious of rewrites (maybe AI changes the calculus here), but at least they
+chose a reasonable stack to move to (we are currently on Windows Server). And
+maybe knowing a bit about Kubernetes will help me operate effectively in the
+rewritten application.

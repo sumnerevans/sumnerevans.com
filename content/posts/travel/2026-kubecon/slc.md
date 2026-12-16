@@ -4,13 +4,14 @@ date: 2026-11-15T06:25:00-06:00
 tags:
   - Travel
   - Salt Lake City
+draft: true
 ---
 
 This week, I attended went to Salt Lake City, Utah for KubeCon with my friend
 [Tyler](https://tbwright.dev/). The conference was Monday-Thursday, and we went
 for a few days beforehand and stayed a few days afterwards as well. I wrote
-about [the conference itself]({{<ref"./conference.md">}} in another post, but
-this post talks about the other things we did.
+about [the conference itself]({{<ref"./index.md">}}) in another
+post, but this post talks about the other things we did.
 
 On Saturday we flew into SLC via Frontier. A few days before we left, Tyler
 injured his ankle, and so he was on crutches through the airports. We made it to
@@ -30,9 +31,10 @@ After dinner, the knee scooter was delivered, and we spent a half hour in the
 lobby of the hotel putting it together. The front desk guy even helped us by
 giving us scissors and helped us deal with the trash.
 
-- Saturday travel
-  - Went to the bar Utah BYU
-  - Put together scooter
+On Sunday, we ventured a few blocks to a Target to buy some supplies. The
+journey was definitely faster with Tyler on the scooter than if he was on
+crutches. We then found a bar and watched the Broncos win against the Panthers.
+We then went to a theatre to watch _You Can See Everything_.
 
 - Sunday
   - Target
