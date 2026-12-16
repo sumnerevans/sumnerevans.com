@@ -6,9 +6,10 @@ tags:
   - Review
 ---
 
-A few weeks ago, I attended KubeCon and I took my Framework 13 Pro as my sole
-laptop. It worked really well during my trip, and I think it's a great option if
-you are looking for a solid travel laptop.
+A few weeks ago, I
+[attended KubeCon]({{<ref"../travel/2026-kubecon/index.md">}}) laptop. It worked
+really well during my trip, and I think it's a great option if you are looking
+for a solid travel laptop.
 
 In no particular order, here are a few things that really stood out for the
 travel use-case:
