@@ -4,12 +4,15 @@ Date: 2026-12-02T11:42:00-0600
 tags:
   - Framework 13 Pro
   - Review
+image: images/laptop.jpg
 ---
 
 A few weeks ago, I
-[attended KubeCon]({{<ref"../travel/2026-kubecon/index.md">}}) laptop. It worked
+[attended KubeCon]({{<ref"../../travel/2026-kubecon/index.md">}}) laptop. It worked
 really well during my trip, and I think it's a great option if you are looking
 for a solid travel laptop.
+
+![Framework 13 Pro at KubeCon](images/laptop.jpg)
 
 In no particular order, here are a few things that really stood out for the
 travel use-case:
