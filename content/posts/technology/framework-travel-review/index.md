@@ -12,8 +12,6 @@ A few weeks ago, I
 really well during my trip, and I think it's a great option if you are looking
 for a solid travel laptop.
 
-![Framework 13 Pro at KubeCon](images/laptop.jpg)
-
 In no particular order, here are a few things that really stood out for the
 travel use-case:
 
@@ -37,6 +35,8 @@ travel use-case:
   backpack. I packed all my clothes, toiletries, and laptop in a single bag
   because I was flying Frontier, and the laptop itself barely contributed to the
   weight.
+
+![Framework 13 Pro at KubeCon](images/laptop.jpg)
 
 I did a [full review][rev] a few weeks ago, so if you want more details, take a
 look at that article. I am looking forward to future trips where I will continue
