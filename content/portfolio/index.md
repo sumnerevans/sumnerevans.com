@@ -562,6 +562,65 @@ build:
 
 ## Presentations
 
+<details id="presentation-lug-plain-text-accounting" class="portfolio-item no-logo">
+  <summary>
+    <h3>
+      Plain Text Accounting
+      <a class="permalink" href="#presentation-lug-plain-text-accounting"
+        aria-label="Permalink to Plain Text Accounting">{{< ico "tabler" "outline/link" >}}</a>
+    </h3>
+    <span>October 2026</span>
+    <p>
+      <a href="./presentations/plain-text-accounting.pdf" target="_blank">
+        {{< ico "tabler" "outline/presentation" >}} Slides</a>
+      | <a href="{{<ref"../posts/money/plain-text-accounting.md">}}">
+        {{< ico "tabler" "outline/license" >}} Blog Post</a>
+    </p>
+  </summary>
+  <div>
+    <p>
+      I gave this talk at Mines LUG. I discussed some fundamental personal
+      finance concepts, and then discussed double-entry bookkeeping. Then, I
+      discussed <code>hledger</code>, an open source plain-text accounting
+      software written in Haskell.
+    </p>
+  </div>
+</details>
+
+<details id="presentation-software-architecture-from-first-principles" class="portfolio-item no-logo">
+  <summary>
+    <h3>
+      Software Architecture from First Principles
+      <a class="permalink" href="#presentation-software-architecture-from-first-principles"
+        aria-label="Permalink to Software Architecture from First Principles">{{< ico "tabler" "outline/link" >}}</a>
+    </h3>
+    <span>October 2026</span>
+    <p>
+      <a href="./presentations/software-architecture-from-first-principles.pdf" target="_blank">
+        {{< ico "tabler" "outline/presentation" >}} Slides</a>
+    </p>
+  </summary>
+  <div>
+    <p>
+      I gave this talk at Mines ACM. I discussed what software architecture is
+      and how architects think about <i>trade-offs</i> and <i>constraints</i> in
+      relation to the <i>desired properties</i>.
+    </p>
+    <p>
+      I focused on discussing two conceptual frameworks that have been used to
+      solve real software architecture problems across many different domains:
+      <i>Separation of Concerns</i> and <i>Interfaces</i>. I discussed how
+      similar patterns emerge to solve problems across different levels of
+      abstraction and these frameworks help us reason about the trade-offs based
+      on previous experience.
+    </p>
+    <p>
+      I finished the talk with a brief discussion of Conway's Law and how it
+      applies even in the AI age with AI agents.
+    </p>
+  </div>
+</details>
+
 <details id="presentation-acm-swe-career-llm-world" class="portfolio-item no-logo">
   <summary>
     <h3>
