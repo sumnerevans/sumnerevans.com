@@ -30,10 +30,10 @@ build:
   </summary>
   <div>
     <p>
-      I transitioned to an IC role as a forward deployed engineer responsible building integrations with
-      third-party vendors. I work on every part of the project including building prototypes, gathering
-      technical requirements, supporting vendor build-out efforts, and implementation and delivery of the
-      integration.
+      I transitioned to an IC role as a forward deployed engineer working on
+      every technical aspect of our implementation projects including building
+      prototypes, gathering technical requirements, supporting vendor API
+      build-out efforts, and implementation and delivery of the integration.
     </p>
   </div>
 </details>
@@ -57,7 +57,7 @@ build:
     <p>
       I
       <a href="{{<ref"../posts/life-updates/joining-canam/index.md">}}">joined Can/Am Technologies</a>
-      as a Senior Implementation Tech Lead. I lead a team of forward-deployed engineers responsible for
+      as a Senior Implementation Tech Lead. I lead a team of implementation engineers responsible for
       building integrations with third-party systems.
     </p>
     <details open class="normal-expander">
